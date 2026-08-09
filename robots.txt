@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://DMkeji.github.io/sitemap.xml
