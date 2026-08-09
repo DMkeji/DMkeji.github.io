@@ -1,6 +1,6 @@
 # DMkeji.github.io
 
-DMkeji 官方网站，由 GitHub Pages 托管。
+DMkeji 官方网站 · 飞智AI 产品官网，由 GitHub Pages 托管。
 
 访问地址：<https://DMkeji.github.io>
 
